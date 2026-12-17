@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="PhotoAnalyzer - A photographic analysis application by Rui Pinto.">
+
+    <title>PhotoAnalyzer | Rui Pinto</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fa;
+            color: #202b3c;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #111827;
+            color: white;
+            padding: 75px 20px;
+            text-align: center;
+        }
+
+            header h1 {
+                font-size: clamp(2.5rem, 6vw, 4rem);
+                margin-bottom: 12px;
+            }
+
+            header p {
+                color: #cbd5e1;
+                font-size: 1.15rem;
+            }
+
+        .container {
+            max-width: 850px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 35px;
+            border-radius: 14px;
+            box-shadow: 0 5px 25px rgba(0,0,0,.06);
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            margin-bottom: 18px;
+            color: #172554;
+        }
+
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+            a:hover {
+                text-decoration: underline;
+            }
+
+        .github {
+            display: inline-block;
+            margin-top: 20px;
+            background: #2563eb;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+            .github:hover {
+                background: #1d4ed8;
+                text-decoration: none;
+            }
+
+        .license {
+            margin-top: 20px;
+            font-size: .95rem;
+        }
+
+        .license-icons {
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            flex-wrap: wrap;
+        }
+
+            .license-icons img {
+                max-width: 1.5em;
+                max-height: 1.5em;
+            }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+            font-size: .85rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>PhotoAnalyzer</h1>
+        <p>Explore. Analyse. Discover.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>About the Project</h2>
+
+            <p>
+                Welcome to the official PhotoAnalyzer project page.
+                Here you can explore the application, discover its
+                features and access the project's source code.
+            </p>
+
+            <a class="github"
+               href="https://github.com/ruispinto/PhotoAnalyzer"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Project on GitHub
+            </a>
+        </section>
+
+        <section class="card">
+            <h2>Copyright and Licensing</h2>
+
+            <div class="license">
+
+                <a href="https://github.com/ruispinto/PhotoAnalyzer">
+                    PhotoAnalyzer
+                </a>
+                © 2026 by
+
+                <a href="https://github.com/ruispinto">
+                    Rui Pinto
+                </a>
+
+                is licensed under
+
+                <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
+                    Creative Commons
+                    Attribution-NonCommercial-NoDerivatives
+                    4.0 International
+                </a>
+
+                <div class="license-icons">
+
+                    <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg"
+                         alt="Creative Commons">
+
+                    <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg"
+                         alt="Attribution">
+
+                    <img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg"
+                         alt="NonCommercial">
+
+                    <img src="https://mirrors.creativecommons.org/presskit/icons/nd.svg"
+                         alt="NoDerivatives">
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 Rui Pinto · PhotoAnalyzer
+    </footer>
+
+</body>
+</html>

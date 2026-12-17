@@ -3,6 +3,7 @@
 #                 report with metadata
 #-----------------------------------------------
 # Version 1.00 - © 2026, Rui Pinto
+# License: CC BY-NC-ND 4.0
 #-----------------------------------------------
 
 #!/usr/bin/env python3
